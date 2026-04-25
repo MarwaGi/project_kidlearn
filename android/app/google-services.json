@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "293825449222",
+    "project_id": "kidlearn-712f6",
+    "storage_bucket": "kidlearn-712f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293825449222:android:68c0a675b3843f118d2287",
+        "android_client_info": {
+          "package_name": "com.example.project_kidlearn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3KvJOV6d_GQls5qZW9BlvCFlqKWZHhgo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
